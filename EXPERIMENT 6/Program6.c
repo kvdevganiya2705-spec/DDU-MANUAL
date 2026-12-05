@@ -1,7 +1,6 @@
 /* MADE BY - KAUSHAL DEVGANIYA
    DDU - IT - F3
    ROLL NO - 151
-   DATE - 02/08/2026*/
 
 // This is PSC lab manual's 6th experiment 5th practical//
 
